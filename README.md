@@ -189,4 +189,4 @@ MIT License
 
 ## 作者
 
-Nexus Team
+Almmor
