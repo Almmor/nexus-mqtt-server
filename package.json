@@ -1,0 +1,23 @@
+{
+  "name": "nexus-mqtt-server",
+  "version": "1.0.0",
+  "description": "A high-performance MQTT broker server with full protocol support",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "mqtt",
+    "broker",
+    "server",
+    "iot",
+    "messaging"
+  ],
+  "author": "Nexus Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
